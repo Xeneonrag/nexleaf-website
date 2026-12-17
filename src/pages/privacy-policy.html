@@ -4,7 +4,7 @@ description: The Dicebound Privacy Policy: what information the game collects, h
 layout: legal
 status: published
 kicker: Dicebound · Nexleaf
-updated: December 8, 2026
+updated: December 16, 2026
 -->
 <p>This Privacy Policy explains what information is collected when you play <strong>Dicebound</strong> (the "game"), how it is used, who processes it, and the choices you have. Dicebound is developed and published by <strong>Nexleaf</strong> ("Nexleaf", "we", "us"), an independent game developer based in North Carolina, United States.</p>
 
@@ -14,7 +14,7 @@ updated: December 8, 2026
     <li>Dicebound shows an ad only when you choose to watch one for a reward. Our ad partners, Unity LevelPlay and Unity Ads, collect device and ad-interaction data to show those ads.</li>
     <li>Ads are personalised using your device's advertising ID only if you allow it. On iPhone and iPad, that also needs your permission in Apple's tracking prompt. You can change your choice at any time.</li>
     <li>Real-money purchases are processed by Google Play or the Apple App Store. We never see your payment details.</li>
-    <li>Dicebound has no analytics tools of our own and no free-text or voice chat. We do not sell your information for money.</li>
+    <li>Other players can see leaderboard entries and profiles. Choose a player name that keeps your real identity private. Dicebound has no free-text or voice chat.</li>
     <li>You can delete your account and its data at any time, in the game or by email.</li>
   </ul>
 </div>
@@ -56,14 +56,18 @@ updated: December 8, 2026
 </ul>
 <p>Before the first ad loads, the game asks whether our ad partners may use data from your device to show ads that suit you. If you say no, ads are still shown, but they are not personalised and your advertising ID is not used for that purpose. On iOS, the advertising ID is only available if you also allow tracking in Apple's App Tracking Transparency prompt. Our ad partners may still use the information above to deliver ads, count views and rewards, cap how often an ad is shown, and prevent fraud.</p>
 
-<h3>Purchases</h3>
+<h3>Rankings and online services</h3>
+<p>Dicebound uses player IDs, scores, profile details and team results to check records and display rankings. The game can save a snapshot of both players in a co-op run separately from each player's own save. Online services also process requests for in-game mail and rewards.</p>
+
+<h3>Purchases and pre-registration</h3>
+<p>Google Play manages pre-registration. To deliver the free Epic reward, Dicebound checks the store transaction and saves the awarded die and delivery status with the loaded profile. This lets the game show a confirmation and avoid giving the same profile a second reward. The store may keep its own records. See <a href="{{root}}virtual-items/">Virtual Items and Refunds</a>.</p>
 <p>You can buy some items, such as Gems and item packs, with real money. Purchases are made through Google Play or the Apple App Store, which handle your payment. We receive a confirmation from the store that includes the product you bought, a transaction ID and a receipt, so we can check the purchase is genuine and deliver it. A record of what you bought (for example which packs you own) is saved with your progress, and online with your account if you are signed in. We never receive your card number or other payment details.</p>
 
 <h3>Support and player reports</h3>
 <p>If you email us, we receive your email address and whatever you include in the message. When you report a player in the game, your email app opens a message addressed to us that is pre-filled with the reported player's name and ID, the reason, your own player name and ID, the game version and the date. Nothing is sent unless you send that email.</p>
 
-<h3>Data stored only on your device</h3>
-<p>The game keeps your save files, your sign-in session and a small technical log of co-op connections on your device. These are not sent to us.</p>
+<h3>Data on your device</h3>
+<p>The device holds your local save, sign-in session, ad preferences and a technical log of co-op connections. Linked progress is also backed up online as described above. Guest play can still involve an online player ID, match records and social features.</p>
 
 <h2>Information we do not collect</h2>
 <p>Dicebound does not collect or request:</p>
@@ -72,7 +76,7 @@ updated: December 8, 2026
   <li>your precise location, contacts, photos, camera or microphone;</li>
   <li>your payment or card details, which stay with Google Play or the Apple App Store.</li>
 </ul>
-<p>Apart from the ad software described above, the game contains no analytics, crash-reporting or attribution software. Nexleaf does not itself read or store your advertising ID.</p>
+<p>Unity services may process device and app identifiers, version information, service requests, error and performance information, and purchase records to operate the game, check transactions and diagnose failures. This is separate from the choice about personalised ads.</p>
 
 <h2>How we use information</h2>
 <ul>
@@ -93,7 +97,7 @@ updated: December 8, 2026
   <li><strong>Co-op teammates</strong> can see your player card (name, picture, banner, badges, level, runs played and highest wave) and the deck you bring into the match.</li>
   <li>Anyone who knows your exact player name and tag, or your player ID, can send you a friend request. You can decline it or block them.</li>
 </ul>
-<p>There are no public leaderboards and no public player search.</p>
+<p><strong>Leaderboards are visible to other players.</strong> A trophy ranking can show your player name, score and profile. Your profile can include your avatar, banner, badges, VIP status, showcase, level, match count, dice collection count and best waves. Co-op rankings can show both teammates, the difficulty, wave reached and the dice and levels used in the run. People outside your friends list can see these results.</p>
 
 <h2>Who processes your information</h2>
 <p>We use the service providers below to run the game. They process information on our behalf or under their own privacy policies.</p>
@@ -101,8 +105,9 @@ updated: December 8, 2026
 <table>
   <thead><tr><th>Provider</th><th>What it is used for</th><th>Information involved</th></tr></thead>
   <tbody>
-    <tr><td>Unity Technologies (Unity Gaming Services: Authentication, Cloud Save, Friends, Lobby, Relay)</td><td>Accounts, online saves, friends, and connecting co-op matches</td><td>Player ID, player name, linked sign-in identifier, saved progress, friends and blocks, presence, lobby details, IP address</td></tr>
+    <tr><td>Unity Technologies (Unity Gaming Services: Authentication, Cloud Save, Cloud Code, Leaderboards, Friends, Lobby, Relay)</td><td>Accounts, online saves, rankings, in-game mail, friends and co-op matches</td><td>Player ID, player name, linked sign-in identifier, saved progress, team records, scores, profile details, friends and blocks, presence, lobby details, IP address</td></tr>
     <tr><td>Unity Technologies (Unity LevelPlay mediation, ironSource Ads, Unity Ads)</td><td>Rewarded ads, ad measurement and fraud prevention, and ad personalisation if you allow it</td><td>Advertising ID (if allowed), app-specific device identifiers, device and network information, IP address and approximate location, ad interactions</td></tr>
+    <tr><td>Unity In-App Purchasing and service diagnostics</td><td>Purchase verification, delivery and troubleshooting</td><td>Identifiers, purchase history, app version and diagnostic data</td></tr>
     <tr><td>Google (Google Play Billing), on Android, and Apple (App Store In-App Purchase), on iOS</td><td>Payments for purchases</td><td>Your purchase and the payment details you give the store (we do not receive payment details)</td></tr>
     <tr><td>Google (Google Play Games Services), on Android</td><td>Sign-in</td><td>Your Google Play Games player identity</td></tr>
     <tr><td>Apple (Sign in with Apple), on iOS</td><td>Sign-in</td><td>Your Apple user identifier</td></tr>
@@ -121,6 +126,7 @@ updated: December 8, 2026
   <li><strong>Account, online save, friends and blocks:</strong> kept until you delete your account.</li>
   <li><strong>Presence, invitations and lobbies:</strong> temporary. Invitations expire after about 90 seconds, and lobbies exist only while they are in use.</li>
   <li><strong>Data on your device:</strong> kept until you delete your account in the game or remove the game and its data.</li>
+  <li><strong>Ranking records:</strong> team snapshots can remain on the shared board after an individual save is deleted, until displaced by other results or removed separately. Contact us to request a review or removal of a remaining entry.</li>
   <li><strong>Purchase records:</strong> kept with your account until you delete it, and longer where tax or accounting law requires.</li>
   <li><strong>Ad data:</strong> collected and kept by our ad partners under their own privacy policies.</li>
   <li><strong>Support emails and player reports:</strong> kept for as long as needed to handle the request and keep the game safe, and for no longer than 24 months.</li>
@@ -128,7 +134,7 @@ updated: December 8, 2026
 <p>After deletion, our service providers may keep residual copies in their backups and logs for a limited time under their own policies.</p>
 
 <h2>Deleting your account and data</h2>
-<p>You can permanently delete your account inside the game at <strong>Settings &gt; Account &gt; Delete Account</strong>, or ask us to do it by email. Deletion removes your account, player name, online save, friends list, friend requests and blocks, and cannot be undone. Full details are on the <a href="{{root}}account-deletion/">Account Deletion</a> page.</p>
+<p>You can permanently delete your account inside the game at <strong>Settings &gt; Account &gt; Delete Account</strong>, or ask us to do it by email. Deletion removes your account, online save, friends list, friend requests and blocks. It cannot be undone. Shared ranking records are described above. Full details are on the <a href="{{root}}account-deletion/">Account Deletion</a> page.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
