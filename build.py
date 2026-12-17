@@ -98,9 +98,10 @@ def render_games(root):
     <p class="badges"><span class="badge badge-live">{html.escape(g['status'])}</span><span class="badge">{html.escape(g['platforms'])}</span></p>
     <p class="lead">{html.escape(g['description'])}</p>
     <ul class="ticks">{features}</ul>
+    <p>Pre-register in the UK, Canada or Australia for one free random Epic die at launch.</p>
     <div class="stores">
-      {store_button("Google Play", "Get it on", g.get("google_play_url", ""))}
-      {store_button("App Store", "Download on the", g.get("app_store_url", ""))}
+      {store_button("Google Play", "Pre-register on", g.get("google_play_url", ""))}
+      <a class="btn btn-ghost" href="{root}press/">Press kit</a>
     </div>
   </div>
 </article>{gallery}""")
@@ -199,6 +200,7 @@ for page in pages:
         "robots": '<meta name="robots" content="noindex">' if is_draft or slug == "404" else "",
         "root": root,
         "email": site["email"],
+        "play": site["games"][0]["google_play_url"],
         "studio": site["studio"],
         "tagline": site["tagline"],
         "year": str(date.today().year),

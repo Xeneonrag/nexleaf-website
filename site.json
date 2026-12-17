@@ -6,6 +6,7 @@
   "announcement": "",
   "nav": [
     { "label": "Games", "href": "#games", "home_anchor": true },
+    { "label": "Press", "slug": "press" },
     { "label": "Support", "slug": "support" },
     { "label": "Privacy", "slug": "privacy-policy" },
     { "label": "Terms", "slug": "terms-of-service" }
@@ -21,12 +22,12 @@
     {
       "name": "Dicebound",
       "genre": "Dice Tower Defense",
-      "status": "In Development",
-      "platforms": "Planned for Android and iOS",
-      "description": "Build a deck of dice, place them on your board and merge matching dice to power them up while waves of monsters march down the path. Every merge is a gamble: the new dice is stronger, but which dice you get is up to chance.",
+      "status": "Pre-registration",
+      "platforms": "Android · iOS planned",
+      "description": "Pick five dice and defend the path. Merge a matching pair for more pips and you might lose the very ability keeping your board alive.",
       "features": [
         "Collect and upgrade dozens of dice, each with its own ability",
-        "Play solo or team up with a friend in online co-op",
+        "Survive solo, team up in co-op or compete in PvP",
         "Shape each run with cards, bosses and a mastery tree",
         "Daily quests and monthly events with their own rewards"
       ],
@@ -34,7 +35,7 @@
       "art": "assets/img/dicebound-title.jpg",
       "art_alt": "Dicebound title screen: mossy stone dice beside a forest path",
       "screenshots": [],
-      "google_play_url": "",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.nexleaf.dicebound",
       "app_store_url": ""
     }
   ]
